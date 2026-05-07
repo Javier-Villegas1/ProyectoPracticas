@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Web oficial de KOI Esports – Equipo de League of Legends fundado por Ibai Llanos y Gerard Piqué. Noticias, jugadores y multimedia de LoL.">
+    <title>KOI Esports</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="custom.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" href="multimedia/madKoifavicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top" role="navigation" aria-label="Menú principal">
+            <div class="container">
+                <a class="navbar-brand" href="#" aria-label="Volver al inicio">
+                    <img src="multimedia/logoKoi.png" alt="Logo KOI">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#logros">Logros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#noticias">Noticias</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#multimedia">Multimedia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="bg-dark text-white text-center py-5">
+        <div class="container hero-content">
+            <h1 class="display-3">Movistar KOI</h1>
+            <p class="lead">Equipo competitivo de League of Legends fundado por la fusión de 3 equipos (KOI, Movistar
+                riders, Mad lions) en 2024</p>
+            <a href="#equipo" class="btn btn-primary btn-lg" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ver el roster completo">Conoce al equipo</a>
+        </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section id="equipo" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Roster Oficial - League of Legends Movistar KOI (LEC 2026)</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <!-- Myrwn -->
+                <div class="col">
+                    <div class="card team-card h-100 text-center">
+                        <img src="multimedia/Myrwn.webp" class="card-img-top" alt="Myrwn - Top Laner">
+                        <div class="card-body">
+                            <h5 class="card-title">Myrwn</h5>
+                            <p class="card-text">Top Laner</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalMyrwn">
+                                Ver Perfil
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Elyoya -->
+                <div class="col">
+                    <div class="card team-card h-100 text-center">
+                        <img src="multimedia/Elyoya.webp" class="card-img-top" alt="Elyoya - Jungla">
+                        <div class="card-body">
+                            <h5 class="card-title">Elyoya</h5>
+                            <p class="card-text">Jungla</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalElyoya">
+                                Ver Perfil
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jojopyum -->
+                <div class="col">
+                    <div class="card team-card h-100 text-center">
+                        <img src="multimedia/jojopyum.webp" class="card-img-top" alt="Joojopyum - Mid Laner">
+                        <div class="card-body">
+                            <h5 class="card-title">Jojopyum</h5>
+                            <p class="card-text">Mid Laner</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalJojopyum">
+                                Ver Perfil
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Supa -->
+                <div class="col">
+                    <div class="card team-card h-100 text-center">
+                        <img src="multimedia/supa.webp" class="card-img-top" alt="Supa - ADC">
+                        <div class="card-body">
+                            <h5 class="card-title">Supa</h5>
+                            <p class="card-text">ADC</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalSupa">
+                                Ver Perfil
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alvaro -->
+                <div class="col">
+                    <div class="card team-card h-100 text-center">
+                        <img src="multimedia/alvaro.webp" class="card-img-top" alt="Alvaro - Support">
+                        <div class="card-body">
+                            <h5 class="card-title">Alvaro</h5>
+                            <p class="card-text">Support</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalAlvaro">
+                                Ver Perfil
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Melzhet -->
+                <div class="col">
+                    <div class="card team-card h-100 text-center">
+                        <img src="multimedia/melzhet.webp" class="card-img-top" alt="Melzhet - Coach">
+                        <div class="card-body">
+                            <h5 class="card-title">Melzhet</h5>
+                            <p class="card-text">Head Coach</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalMelzhet">
+                                Ver Perfil
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGROS (TABS) -->
+    <section id="logros" class="bg-primary text-white py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Palmarés y Logros</h2>
+            <ul class="nav nav-tabs justify-content-center mb-4" id="logrosTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="lec-tab" data-bs-toggle="tab" data-bs-target="#lec" type="button" role="tab" aria-controls="lec" aria-selected="true">LEC</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="superliga-tab" data-bs-toggle="tab" data-bs-target="#superliga" type="button" role="tab" aria-controls="superliga" aria-selected="false">Superliga</button>
+                </li>
+            </ul>
+            <div class="tab-content text-center" id="logrosTabContent">
+                <div class="tab-pane fade show active" id="lec" role="tabpanel" aria-labelledby="lec-tab">
+                    <h3>LEC (League of Legends EMEA Championship)</h3>
+                    <p>Subcampeones de Invierno 2024 - Una de las finales más vistas de la historia.</p>
+                    <p>Top 3 en Primavera 2024.</p>
+                </div>
+                <div class="tab-pane fade" id="superliga" role="tabpanel" aria-labelledby="superliga-tab">
+                    <h3>Superliga (LVP)</h3>
+                    <p>Campeones de Verano 2023 - Movistar Riders.</p>
+                    <p>Campeones de Primavera 2022 - KOI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- NOTICIAS -->
+    <section id="noticias" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Noticias Recientes</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card news-card h-100">
+                        <div class="news-img-wrapper">
+                            <img src="multimedia/noticia1.webp" alt="Noticia 1">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">KOI hostea el roadtrip del spring split de la LEC</h5>
+                            <p class="card-text">La noticia más reciente y relevante es el anuncio
+                                oficial del calendario y equipos para el LEC Spring Roadtrip en Madrid,
+                                que se celebrará del 8 al 10 de mayo de 2026 en el Madrid Arena.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card news-card h-100">
+                        <div class="news-img-wrapper">
+                            <img src="multimedia/noticia2.webp" alt="Noticia 2">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">El Mid laner Joojopyum podria salir de movistar koi</h5>
+                            <p class="card-text">La noticia más reciente y relevante es la posible salida de Joojopyum
+                                de movistar koi,
+                                esto se debe a la cantidad de ofertas desorbitadas que le estan llegando de la lcs (liga
+                                norteAmericana),
+                                la cual lo llevaria a jugar mas cerca de sus familiares ademas de cobrar mas dinero que
+                                en su club actual.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card news-card h-100">
+                        <div class="news-img-wrapper">
+                            <img src="multimedia/noticia3.webp" alt="Noticia 3">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">El adc y top de movistar koi con un pie fuera del equipo</h5>
+                            <p class="card-text">Es ya sabido que Supa y Myrwn adc y top de Movistar koi pueden salir en cualquier momento del club,
+                                esto se debe a que su entrenador lleva 2 años con ellos y no ve la mejoria que el espera para poder alcanzar su objetivo principal,
+                                en su ultima conversacion con los medios dijo "el objetivo es ganar worlds, ningun jugardor es irremplazable", 
+                                a esto hay que sumarle que aun no han renovado y se le acaba la temporada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MULTIMEDIA / CARRUSEL -->
+    <section id="multimedia" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contenido Multimedia</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h3 class="h5 text-center mb-3">Vídeo Destacado</h3>
+                    <div class="ratio ratio-16x9">
+                        <video controls poster="multimedia/noticia1.webp" class="rounded">
+                            <source src="multimedia/video_koi.mp4" type="video/mp4">
+                            Tu navegador no soporta el tag de vídeo.
+                        </video>
+                    </div>
+                    <p class="mt-2 text-muted small">* Vídeo local optimizado (MP4) para asegurar la máxima calidad y control de reproducción.</p>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <h3 class="h5 text-center mb-3">Galería de Imágenes</h3>
+                    <div class="carousel-container">
+                        <div id="carouselMultimedia" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="multimedia/noticia1.webp" class="d-block w-100" alt="Noticia KOI">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="multimedia/noticia2.webp" class="d-block w-100" alt="Noticia KOI 2">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselMultimedia"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span><span class="visually-hidden">Anterior</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselMultimedia"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span><span class="visually-hidden">Siguiente</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="bg-dark text-white py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contacto</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" required aria-required="true">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="email" required aria-required="true">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4 border-top border-secondary">
+        <div class="container">
+            <p>&copy; 2026 KOI Esports. Todos los derechos reservados.</p>
+            <div class="mt-2">
+                <a href="#" class="text-white me-3 text-decoration-none" aria-label="Twitter"><i class="bi bi-twitter"></i> Twitter</a>
+                <a href="#" class="text-white me-3 text-decoration-none" aria-label="Instagram">Instagram</a>
+                <a href="#" class="text-white text-decoration-none" aria-label="YouTube">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALES DE JUGADORES -->
+    <!-- Modal Myrwn -->
+    <div class="modal fade" id="modalMyrwn" tabindex="-1" aria-labelledby="modalMyrwnLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalMyrwnLabel">Perfil de Myrwn</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="multimedia/Myrwn.webp" class="img-fluid rounded mb-3" alt="Myrwn">
+                    <p>Alex "Myrwn" Villarejo es el Top Laner del equipo, conocido por su estilo agresivo y picks fuera del meta.</p>
+                    <a href="https://lol.fandom.com/wiki/Myrwn" target="_blank" class="btn btn-primary">Ver Trayectoria Completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Elyoya (Similar para el resto...) -->
+    <div class="modal fade" id="modalElyoya" tabindex="-1" aria-labelledby="modalElyoyaLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalElyoyaLabel">Perfil de Elyoya</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="multimedia/Elyoya.webp" class="img-fluid rounded mb-3" alt="Elyoya">
+                    <p>Javier "Elyoya" Prades es el Jungla y capitán del equipo, considerado uno de los mejores de Europa.</p>
+                    <a href="https://lol.fandom.com/wiki/Elyoya" target="_blank" class="btn btn-primary">Ver Trayectoria Completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Jojopyum -->
+    <div class="modal fade" id="modalJojopyum" tabindex="-1" aria-labelledby="modalJojopyumLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalJojopyumLabel">Perfil de Jojopyum</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="multimedia/jojopyum.webp" class="img-fluid rounded mb-3" alt="Jojopyum">
+                    <p>Joseph "jojopyun" Joon Pyun es el Mid Laner, una joven promesa con gran talento mecánico.</p>
+                    <a href="https://lol.fandom.com/wiki/Jojopyun" target="_blank" class="btn btn-primary">Ver Trayectoria Completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Supa -->
+    <div class="modal fade" id="modalSupa" tabindex="-1" aria-labelledby="modalSupaLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalSupaLabel">Perfil de Supa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="multimedia/supa.webp" class="img-fluid rounded mb-3" alt="Supa">
+                    <p>David "Supa" Martínez es el ADC del equipo, destacando por su posicionamiento en peleas grupales.</p>
+                    <a href="https://lol.fandom.com/wiki/Supa" target="_blank" class="btn btn-primary">Ver Trayectoria Completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Alvaro -->
+    <div class="modal fade" id="modalAlvaro" tabindex="-1" aria-labelledby="modalAlvaroLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalAlvaroLabel">Perfil de Alvaro</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="multimedia/alvaro.webp" class="img-fluid rounded mb-3" alt="Alvaro">
+                    <p>Álvaro "Alvaro" Fernández es el Support, la pareja inseparable de Supa en la botlane.</p>
+                    <a href="https://lol.fandom.com/wiki/Alvaro_(%C3%81lvaro_Fern%C3%A1ndez)" target="_blank" class="btn btn-primary">Ver Trayectoria Completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Melzhet -->
+    <div class="modal fade" id="modalMelzhet" tabindex="-1" aria-labelledby="modalMelzhetLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalMelzhetLabel">Perfil de Melzhet</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="multimedia/melzhet.webp" class="img-fluid rounded mb-3" alt="Melzhet">
+                    <p>Tomas "Melzhet" Campelos es el Head Coach, el arquitecto detrás del éxito de este bloque de jugadores.</p>
+                    <a href="https://lol.fandom.com/wiki/Melzhet" target="_blank" class="btn btn-primary">Ver Trayectoria Completa</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Inicializar tooltips
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+    </script>
+</body>
+
+</html>

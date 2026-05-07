@@ -1,0 +1,108 @@
+body {
+    font-family: 'Roboto', sans-serif
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700
+}
+
+section {
+    scroll-margin-top: 70px
+}
+
+img {
+    width: 100%;
+    height: auto;
+    object-fit: cover
+}
+
+.navbar {
+    background-color: #2E3192 !important
+}
+
+.navbar .navbar-brand img {
+    width: auto;
+    height: 40px
+}
+
+.navbar .nav-link {
+    color: #000 !important;
+    font-weight: 500
+}
+
+.nav-link.active {
+    color: #000 !important;
+    font-weight: 700
+}
+
+#inicio {
+    background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url(multimedia/noticia1.webp) center/cover;
+    min-height: 50vh
+}
+
+.news-card,
+.team-card {
+    transition: transform .3s ease
+}
+
+.news-card:hover,
+.team-card:hover {
+    transform: translateY(-10px)
+}
+
+.news-card img,
+.team-card img {
+    height: 300px
+}
+
+.news-card {
+    border-left: 5px solid #2E3192
+}
+
+.carousel-container {
+    border-radius: 15px;
+    overflow: hidden;
+    max-width: 800px;
+    margin: 0 auto
+}
+
+.carousel-container .carousel-item {
+    height: 400px;
+    background-color: #000
+}
+
+.carousel-container .carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain
+}
+
+.ratio-16x9 {
+    border-radius: 15px;
+    overflow: hidden
+}
+
+.btn-primary {
+    background-color: #2E3192
+}
+
+.btn-primary:hover {
+    background-color: #1f2170
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+.hero-content {
+    animation: fadeIn 1s ease
+}

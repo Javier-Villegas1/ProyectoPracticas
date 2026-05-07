@@ -1,0 +1,36 @@
+LISTA DE TAREAS PENDIENTES - PROYECTO INTERFAZ WEB (ACTUALIZADO)
+
+Parte 1: Planificación
+[X] Evidencias de tablero Trello (El usuario confirma que lo tiene. Guardar captura en /documentacion/evidencias/).
+[ ] Evidencias de control de versiones en GitHub (Falta subir el repo y poner captura en /documentacion/evidencias/).
+[X] Guía de estilos (Creada en /documentacion/guia_estilos.md).
+[ ] Memoria en PDF (Falta generar el documento final uniendo todo).
+
+Parte 2: Creación
+[X] Implementación de Sass (Archivo /scss/custom.scss creado con variables y anidamiento).
+[X] Optimización de CSS (Estructura preparada para compilación).
+
+Parte 3 y 4: Contenido Multimedia y Elementos Interactivos
+[X] Añadir contenido de Vídeo (Sección añadida con YouTube para mejor rendimiento).
+[X] Justificar en la memoria (Base creada en manual_buenas_practicas.md).
+[X] Añadir componentes interactivos adicionales:
+    - [X] Modales (Para cada jugador del roster).
+    - [X] Tooltips (En el botón del Hero).
+    - [X] Pestañas (Sección de Logros).
+    - [X] Animaciones (FadeIn en el Hero mediante CSS).
+
+Parte 5: Accesibilidad y Usabilidad
+[X] Documentar técnicas de accesibilidad (Manual de buenas prácticas).
+[X] Atributos ARIA (Añadidos a la navegación, formularios y modales).
+[ ] Realizar las actividades de evaluación de accesibilidad (Pendiente por el alumno).
+[ ] Auditoría con herramientas (Pendiente pasar Lighthouse/WAVE).
+
+Anexos y Manuales
+[X] Crear el Manual de Buenas Prácticas (Creado en /documentacion/manual_buenas_practicas.md).
+[ ] Rúbricas (Pendiente completar por el alumno basándose en la web actual).
+[ ] SEO técnico (Opcional, según preferencia del alumno).
+
+PROXIMOS PASOS:
+1. Poner la captura de Trello en /documentacion/evidencias/.
+2. Subir el proyecto a GitHub y poner la captura en /documentacion/evidencias/.
+3. Unir toda la documentación en el PDF final siguiendo las normas del Anexo 5.
